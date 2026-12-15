@@ -1,0 +1,22 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+}
+
+button {
+    cursor: pointer;
+}
+
+.card-btn {
+    padding: 7px 11px;
+    border-radius: 6px;
+    background-color: #374151;
+    color: white;
+    font-size: 13px;
+}
+
+.card-btn:hover {
+    background-color: #1f2937;
+}
